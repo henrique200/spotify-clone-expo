@@ -47,7 +47,6 @@ O app foca em **busca de músicas**, **preview de ~30s (iTunes)**, **fila de rep
 ## ▶️ Como rodar
 
 1) Instale dependências:
-```bash
 npm install
 
 2) Inicie o projeto:
